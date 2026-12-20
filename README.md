@@ -1,8 +1,8 @@
 # Deny Everything: The Cat on the Keyboard
 
 [![Bounty](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
-[![Rank](https://make.fun/badge/kshsbbsn/oneliner10-deny/rank.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/leaderboard)
-[![Reward](https://make.fun/badge/kshsbbsn/oneliner10-deny/reward.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
+[![Rank](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/kshsbbsn/oneliner10-deny/rank.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/leaderboard)
+[![Reward](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/kshsbbsn/oneliner10-deny/reward.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
 
 One-frame picture entry for the make.fun bounty "Deny Everything: The Cat
 on the Keyboard": an orange tabby caught sitting on the keyboard, one paw
